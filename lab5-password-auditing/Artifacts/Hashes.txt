@@ -1,0 +1,3 @@
+WEAK Password: $6$41tdtqNumaSD0Ynz8pkiJGyc2SufTUDOAQAS0nAHylucwDnhnT94MyUk0xY2cas5EBk384szkHiqDVrcuAkbj5bkKVQNzk7d.o/
+
+STRONG Password: $6$mg8afyT30ffA0lk$ThG7uu.S7FabXYIqn/iBgIqfE05aINgNAXRXleslkIURJhj9wes0KiXqRZ7j/gsvJMA1VUUC2W3LE3vy/F/
