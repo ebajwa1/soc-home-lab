@@ -28,16 +28,17 @@ Goal: Show password security awareness without heavy tools by demonstrating pass
 
 ## Screenshots
 - Ubuntu weak password rejected  
-  [Ubuntu weak password rejected](./screenshots/lab05_ubuntu_weak_password_reject.png)
+  [Ubuntu weak password rejected](./Screenshots/lab05_ubuntu_weak_password_reject.png)
 
 - Ubuntu strong password accepted  
-  [Ubuntu strong password accepted](./screenshots/lab05_ubuntu_strong_password_success.png)
+  [Ubuntu strong password accepted](./Screenshots/lab05_ubuntu_strong_password_success.png)
 
 - OpenSSL example hashes (weak vs strong)  
-  [OpenSSL example hashes](./screenshots/lab05_hashes_txt.png)
+  [OpenSSL example hashes](./Screenshots/lab05_hashes_txt.png)
 
 - Windows weak password rejected  
-  [Windows weak password rejected](./screenshots/lab05_windows_weak_rejected.png)
+  [Windows weak password rejected](./Screenshots/lab05_windows_weak_rejected.png)
 
 ## Artifacts
-- 'hashes.txt' (contains weak vs strong SHA-512 hashes generated with OpenSSL)
+- [hashes.txt](./Artifacts/hashes.txt)
+ (contains weak vs strong SHA-512 hashes generated with OpenSSL)
