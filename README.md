@@ -6,7 +6,7 @@ Each lab includes step-by-step instructions, commands, artifacts, and documented
 
 ---
 
-## 🖥️ Architecture
+## Architecture
 - **Host:** Windows 11  
 - **Hypervisor:** VirtualBox  
 - **VMs:**  
@@ -18,7 +18,7 @@ Each lab includes step-by-step instructions, commands, artifacts, and documented
 
 ---
 
-## 🔬 Labs
+## Labs
 - [**Lab 1: Wireshark & Networking**](/lab1-wireshark) — Captured and analyzed ARP, ICMP, DNS, HTTP, and TLS traffic to differentiate normal vs. suspicious activity.  
 - [**Lab 2: Windows Security Event Logs (Authentication)**](/lab2-windows-security-event-logs) — Investigated Windows authentication events (4624/4625) to detect successful and failed logins.  
 - [**Lab 3: Linux Log Analysis**](/lab3-linux-log-analysis) — Analyzed Ubuntu SSH authentication logs with `journalctl` and `/var/log/auth.log` to identify brute-force attempts.  
@@ -27,7 +27,7 @@ Each lab includes step-by-step instructions, commands, artifacts, and documented
 
 ---
 
-## 📂 How to Use This Repo
+## How to Use This Repo
 Each lab folder provides:  
 - Step-by-step instructions  
 - Commands and configurations  
